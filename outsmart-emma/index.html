@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Can You Outsmart Emma?</title>
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&family=Londrina+Solid:wght@400;900&display=swap">
+<style>
+:root{color-scheme:dark;--night:#0c3f48;--deep:#072b32;--brick:#e4573d;--cream:#fff1cf;--ink:#10262b;--p0:#ff8fb8;--p1:#7be0c3;--lamp:#ffd95e}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--night);color:var(--cream);font:500 17px/1.45 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Londrina Solid",Impact,sans-serif;font-weight:900;line-height:1.02;margin:0;text-wrap:balance}
+p{margin:0}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;border:0;border-radius:14px;min-height:48px;padding:10px 18px;font-weight:800;background:var(--cream);color:var(--ink);touch-action:manipulation}
+button:active{transform:translateY(2px)}
+button:focus-visible,input:focus-visible{outline:4px solid var(--lamp);outline-offset:3px}
+button:disabled{opacity:.45;cursor:default}
+[hidden]{display:none!important}
+.quiet{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="c0" viewBox="0 0 120 140">
+  <path d="M30 108C4 112-2 84 14 74" fill="none" stroke="#f0a9a5" stroke-width="7" stroke-linecap="round"/>
+  <path d="M38 84h46l8 42H30z" fill="#ff8fb8"/><path d="M70 84h14l8 42H74z" fill="#e0668f"/>
+  <path d="M38 124h18v10H36zM66 124h20l2 10H66z" fill="#4c4a55"/>
+  <circle cx="34" cy="26" r="15" fill="#3b3944"/><circle cx="82" cy="24" r="15" fill="#3b3944"/><circle cx="35" cy="28" r="8" fill="#f0a9a5"/><circle cx="81" cy="26" r="8" fill="#f0a9a5"/>
+  <path d="M26 52C26 26 44 18 60 18c20 0 32 14 34 30 8 4 18 8 22 14 2 6-4 9-10 9-8 12-26 20-44 20-22 0-36-14-36-39z" fill="#f7f0e6"/>
+  <path d="M26 52C26 26 44 18 60 18c-10 14-14 34-10 72-16-4-24-18-24-38z" fill="#d6cdc6"/>
+  <ellipse cx="66" cy="50" rx="11" ry="12" fill="#3b3944"/><ellipse cx="92" cy="49" rx="7" ry="10" fill="#3b3944"/>
+  <circle cx="69" cy="47" r="4" fill="#fff"/><circle cx="94" cy="46" r="3" fill="#fff"/>
+  <circle cx="114" cy="62" r="6" fill="#ff7a90"/><path d="M80 74q12 6 24-2" fill="none" stroke="#3b3944" stroke-width="3" stroke-linecap="round"/>
+  <path d="M40 92q-10 10-4 22" fill="none" stroke="#e0668f" stroke-width="10" stroke-linecap="round"/>
+</symbol>
+<symbol id="c1" viewBox="0 -6 120 146">
+  <path d="M34 112C6 118-2 92 10 70" fill="none" stroke="#7d8794" stroke-width="18" stroke-linecap="round"/><path d="M34 112C6 118-2 92 10 70" fill="none" stroke="#2f3640" stroke-width="18" stroke-dasharray="9 11"/>
+  <path d="M36 84h50l8 42H28z" fill="#7be0c3"/><path d="M72 84h14l8 42H76z" fill="#45b697"/>
+  <path d="M36 124h20v10H34zM66 124h22l2 10H66z" fill="#2f3640"/>
+  <path d="M26 34L28 6l22 14zM74 18L96 6l0 28z" fill="#5d6774"/><path d="M31 28l1-13 11 8zM82 21l10-6-1 13z" fill="#f7f0e6"/>
+  <path d="M20 54C20 28 40 14 62 14s42 14 42 38c0 26-20 40-42 40S20 80 20 54z" fill="#8f9aa8"/>
+  <path d="M34 44c10-10 22-6 30 2 8-8 24-12 38 0 4 12-4 22-16 22-8 0-14-4-20-10-6 8-14 12-24 10-10-4-14-14-8-24z" fill="#2f3640"/>
+  <path d="M48 76c4-12 14-16 24-16s20 6 22 16c-6 12-16 16-24 16-10 0-18-6-22-16z" fill="#f7f0e6"/>
+  <path d="M42 20L38-1l13 9 11-12 11 12 13-9-4 21q-20-7-40 0z" fill="#ffd95e"/><path d="M42 20q20-7 40 0l1-6q-21-7-42 0z" fill="#e4573d"/><circle cx="50" cy="52" r="8" fill="#fff"/><circle cx="88" cy="52" r="8" fill="#fff"/><circle cx="53" cy="52" r="4.500" fill="#10262b"/><circle cx="91" cy="52" r="4.500" fill="#10262b"/>
+  <ellipse cx="73" cy="68" rx="8" ry="6" fill="#10262b"/><path d="M62 80q11 7 22 0" fill="none" stroke="#10262b" stroke-width="3" stroke-linecap="round"/>
+  <path d="M38 92q-10 10-4 22" fill="none" stroke="#45b697" stroke-width="10" stroke-linecap="round"/>
+</symbol></defs></svg>
+
+<style>
+#home{min-height:100%;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr)}
+#home .art{background:var(--deep);max-height:100vh;position:sticky;top:0}
+#home .art svg{display:block;width:100%;height:100%}
+#home .do{padding:clamp(20px,4vw,64px);align-self:center;display:grid;gap:16px;max-width:640px}
+#home h1{font-size:clamp(42px,6vw,84px)}
+#home .big{display:grid;gap:12px;margin-top:6px}
+#home .big button{display:grid;grid-template-columns:64px 1fr;gap:14px;align-items:center;text-align:start;padding:14px 18px;font-size:19px;border-radius:20px}
+#home .big small{display:block;font-weight:500;font-size:15px;line-height:1.35}
+#home .big svg{width:60px;height:52px}
+#bTv{background:var(--brick);color:#fff}
+#msg{background:var(--lamp);color:var(--ink);padding:12px 16px;border-radius:12px;font-weight:700}
+@media(max-width:700px){#home{display:block}#home .art{position:static;height:28vh;overflow:hidden}}
+</style>
+<main id="home">
+  <div class="art" id="homeArt"></div>
+  <div class="do">
+    <h1>Can You Outsmart Emma?</h1>
+    <p>Emma is the raccoon. She made the crown herself. Beat her to the school roof by answering grade-school questions and betting on how sure you are.</p>
+    <p id="msg" role="status" hidden></p>
+    <div class="big">
+      <button id="bTv"><svg viewBox="0 0 60 52"><rect x="3" y="4" width="54" height="36" rx="5" fill="#10262b"/><rect x="8" y="9" width="44" height="26" rx="2" fill="#7be0c3"/><path d="M18 46h24v4H18z" fill="#10262b"/></svg><span>This is the TV<small>Shows the school, the questions and the race</small></span></button>
+      <button id="bPhone"><svg viewBox="0 0 60 52"><rect x="16" y="1" width="28" height="50" rx="6" fill="#10262b"/><rect x="20" y="7" width="20" height="36" rx="2" fill="#ff8fb8"/><circle cx="30" cy="47" r="2" fill="#fff1cf"/></svg><span>This is a phone<small>Your buzzer. Join as the possum or as Emma</small></span></button>
+      <button id="bLocal" class="quiet"><svg viewBox="0 0 60 52"><path d="M12 20h30l-8-9M48 33H18l8 9" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>One device, pass it around<small>No TV or second phone needed</small></span></button>
+    </div>
+    </div>
+</main>
+
+<style>
+#tv{height:100%;display:grid;grid-template-columns:minmax(0,41fr) minmax(0,59fr);overflow:hidden}
+#tv .scene{background:var(--deep);min-height:0}
+#tv .scene svg{display:block;width:100%;height:100%}
+.pawn{transition:transform .26s ease-in-out}
+#side{display:flex;flex-direction:column;min-height:0;overflow:auto;padding:clamp(14px,2.4vw,46px);gap:clamp(10px,1.5vw,26px)}
+#bar{display:flex;gap:14px;align-items:center;font-size:clamp(14px,1.35vw,26px);font-weight:800}
+#bar .pl{display:flex;align-items:center;gap:8px;padding:4px 14px 4px 6px;border-radius:99px;color:var(--ink)}
+#bar .pl svg{width:2em;height:2.300em}
+#bar .sp{flex:1}
+#bar button{min-height:44px;font-size:15px;padding:6px 14px}
+#panel{flex:1;display:flex;flex-direction:column;justify-content:center;gap:clamp(12px,1.8vw,30px)}
+#panel h2{font-size:clamp(32px,4.4vw,84px)}
+#panel p{font-size:clamp(17px,1.75vw,34px)}
+.ans{display:grid;grid-template-columns:1fr 1fr;gap:clamp(8px,1.1vw,20px)}
+.ans div{background:var(--cream);color:var(--ink);border-radius:clamp(12px,1.3vw,24px);padding:clamp(10px,1.4vw,26px);font-weight:800;font-size:clamp(17px,2vw,38px);line-height:1.15;display:flex;gap:.6em;align-items:center}
+.ans b{font:900 1.300em/1 "Londrina Solid",Impact,sans-serif;color:var(--brick)}
+.ans .no{background:#1b5660;color:#b9d3d3}.ans .no b{color:inherit}
+.ans .yes{background:var(--lamp)}
+.time{height:clamp(10px,1vw,18px);border-radius:99px;background:var(--deep);overflow:hidden}
+.time i{display:block;height:100%;background:var(--lamp);transform-origin:left}
+.doors{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(8px,1.4vw,26px)}
+.door{background:var(--brick);color:#fff;border-radius:16px 16px 0 0;padding:clamp(12px,1.6vw,30px) clamp(10px,1.2vw,24px);aspect-ratio:3/3.900;display:flex;flex-direction:column;justify-content:space-between;box-shadow:inset 0 0 0 clamp(4px,.5vw,9px) #b83d28;position:relative}
+.door::after{content:"";position:absolute;right:11%;top:52%;width:11%;aspect-ratio:1;border-radius:50%;background:var(--lamp)}
+.door h3{font-size:clamp(19px,2.300vw,44px)}
+.door span{font-weight:800;font-size:clamp(14px,1.4vw,27px)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(8px,1.2vw,22px)}
+.chip{border-radius:18px;padding:clamp(10px,1.2vw,24px);color:var(--ink);font-weight:700;font-size:clamp(15px,1.45vw,28px);line-height:1.3}
+.chip strong{display:block;font:900 1.600em/1.05 "Londrina Solid",Impact,sans-serif}
+.p0{background:var(--p0)}.p1{background:var(--p1)}
+.join{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(14px,2vw,36px);align-items:center}
+.join .qr{background:#fff;padding:14px;border-radius:18px;width:clamp(130px,17vw,330px)}
+.join .qr svg{display:block;width:100%}
+.join ol{margin:0;padding-inline-start:1.2em;font-size:clamp(16px,1.6vw,31px)}
+.join li{margin-block:.35em}
+.join .code{display:block;margin-block:.1em;font:900 clamp(44px,5.500vw,110px)/1 "Londrina Solid",Impact,sans-serif;color:var(--lamp);letter-spacing:.08em}
+.stake{color:var(--lamp);font-weight:800}
+table{border-collapse:collapse;width:100%;font-size:clamp(15px,1.4vw,27px)}
+td,th{text-align:start;padding:.3em .4em;border-bottom:2px solid #1b5660}
+@media(max-width:700px){#tv{grid-template-columns:minmax(0,1fr);grid-template-rows:36% minmax(0,1fr)}#bar #bFull{display:none}#bar{flex-wrap:wrap;gap:5px;font-size:13px}#bar .pl{padding-right:9px;gap:4px}#bar button{padding:6px 10px;font-size:13px}#panel{justify-content:flex-start}}
+</style>
+<main id="tv" hidden>
+  <div class="scene" id="scene"></div>
+  <div id="side"><div id="bar"></div><div id="panel" aria-live="polite"></div></div>
+</main>
+
+<style>
+.pad{color:var(--ink);background:var(--cream);display:flex;flex-direction:column;gap:14px;padding:18px max(16px,5vw) 24px}
+#phone{min-height:100%}#phone>.pad{min-height:100%;min-height:100dvh}
+#panel .pad{border-radius:22px;padding:18px}
+.pad h2{font-size:34px!important}.pad p{font-size:17px!important}
+.pad .top{display:flex;align-items:center;gap:10px;font-weight:800}
+.pad .top svg{width:46px;height:54px}.pad .top span:last-child{margin-inline-start:auto}
+.pad button{background:var(--ink);color:#fff}
+.pad .opt{display:flex;gap:12px;align-items:center;text-align:start;min-height:62px;font-size:18px;line-height:1.2;width:100%}
+.pad .opt b{font:900 26px/1 "Londrina Solid",Impact,sans-serif;color:var(--lamp);min-width:1em}
+.pad .opt small{display:block;font-weight:500;font-size:14px;margin-top:3px}
+.pad .opt[aria-pressed=true]{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 4px var(--ink)}
+.pad .opt[aria-pressed=true] b{color:var(--brick)}
+.pad .opts{display:grid;gap:10px}
+.pad .go{background:var(--brick);min-height:58px;font-size:20px}
+.pad .chips{display:flex;flex-wrap:wrap;gap:8px}.pad .chips button{font-size:15px;min-height:44px;padding:8px 14px;border-radius:99px}
+.pad .chips [aria-pressed=true]{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 3px var(--ink)}
+.pad input{width:100%;min-height:52px;font-size:18px;font-weight:700;border:3px solid var(--ink);border-radius:14px;padding:8px 14px;background:#fff;color:var(--ink)}
+.pad label{font-weight:800;display:grid;gap:6px}
+.pad .who{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pad .who button{padding:14px;display:grid;justify-items:center;gap:4px;font-size:18px;color:var(--ink)}
+.pad .who small{font-size:14px;font-weight:700}
+#code{font-size:34px;text-transform:uppercase;letter-spacing:.2em}
+.pad .who svg{width:86px;height:100px}
+.pad .who .p0{background:var(--p0)}.pad .who .p1{background:var(--p1)}
+.pad .who [aria-pressed=true]{outline:5px solid var(--ink)}
+.pad .link{background:none;color:inherit;text-decoration:underline;font-weight:700;align-self:start;padding-inline:0}
+</style>
+<main id="phone" hidden></main>
+
+<script src="game.js"></script>
+</body></html>
