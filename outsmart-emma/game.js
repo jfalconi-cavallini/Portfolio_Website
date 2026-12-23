@@ -2946,7 +2946,7 @@ const ROOMS = {
     }
     if (S.phase === "lobby") {
       const ready = S.in[0] && S.in[1];
-      put("lobby|" + ready + S.stake + S.gid, `${top(me)}<h2>${ready ? "Both in. Set the stakes" : "You're in"}</h2><p>${ready ? "What does the loser owe?" : S.in[0] ? "Waiting for Emma. She is on her way, allegedly." : "Waiting for the possum to join."}</p><div class="chips">${STAKES.map((s, i) => `<button data-i="${i}" aria-pressed="${S.stake === s}">Loser ${s}</button>`).join("")}</div><label>Or make up your own: loser\u2026<input id="stake" maxlength="60" autocomplete="off" value="${esc(STAKES.includes(S.stake) ? "" : S.stake)}" placeholder="has to sing in the car"></label><button class="go" ${ready ? "" : "disabled"}>Ring the bell</button>${role === "phone" ? '<button class="link">Leave</button>' : ""}`, me);
+      put("lobby|" + ready + S.stake + S.gid, `${top(me)}<h2>${ready ? "Both in. Set the stakes" : "You're in"}</h2><p>${ready ? "What does the loser owe?" : me === 0 ? "Waiting for Emma. She is on her way, allegedly." : "Waiting for the possum to join."}</p><div class="chips">${STAKES.map((s, i) => `<button data-i="${i}" aria-pressed="${S.stake === s}">Loser ${s}</button>`).join("")}</div><label>Or make up your own: loser\u2026<input id="stake" maxlength="60" autocomplete="off" value="${esc(STAKES.includes(S.stake) ? "" : S.stake)}" placeholder="has to sing in the car"></label><button class="go" ${ready ? "" : "disabled"}>Ring the bell</button>${role === "phone" ? '<button class="link">Leave</button>' : ""}`, me);
       const st = (v) => send2(me, { stake: v, stakeAt: Date.now() });
       on("[data-i]", (i) => st(STAKES[i]));
       const n = el.querySelector("#stake");
