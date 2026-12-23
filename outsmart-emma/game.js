@@ -2317,6 +2317,8 @@ var qrcode = function() {
 }));
 
 ;var __defProp = Object.defineProperty;
+var __defProps = Object.defineProperties;
+var __getOwnPropDescs = Object.getOwnPropertyDescriptors;
 var __getOwnPropSymbols = Object.getOwnPropertySymbols;
 var __hasOwnProp = Object.prototype.hasOwnProperty;
 var __propIsEnum = Object.prototype.propertyIsEnumerable;
@@ -2332,6 +2334,7 @@ var __spreadValues = (a, b) => {
     }
   return a;
 };
+var __spreadProps = (a, b) => __defProps(a, __getOwnPropDescs(b));
 const ROOMS = {
   math: { name: "Math room", q: [
     [1, "What is 7 \xD7 8?", "56", "54", "48", "63", "Handy trick: 5, 6, 7, 8. 56 = 7 \xD7 8."],
@@ -2664,8 +2667,9 @@ const ROOMS = {
     hangup2();
     hear = fn;
     lostAt = Date.now();
-    clients = RELAYS.map((u) => {
-      const c = mqtt.connect(u, { clientId: "oe-" + Math.random().toString(16).slice(2), keepalive: 20, reconnectPeriod: 1500, connectTimeout: 8e3, resubscribe: true });
+    clients = RELAYS.map((r) => {
+      const m = /^(wss?:\/\/)(\w+)@(.+)$/.exec(r), u = m ? m[1] + m[3] : r;
+      const c = mqtt.connect(u, __spreadProps(__spreadValues({}, m ? { username: m[2] } : {}), { clientId: "oe-" + Math.random().toString(16).slice(2), keepalive: 20, reconnectPeriod: 1500, connectTimeout: 8e3, resubscribe: true }));
       c.on("connect", () => {
         c.subscribe(want.map(topic), { qos: 1 });
         for (const t in out) c.publish(topic(t), out[t], { qos: 1, retain: true });
@@ -2675,16 +2679,16 @@ const ROOMS = {
       c.on("error", () => {
       });
       c.on("message", (tp, b) => {
-        let m;
+        let m2;
         try {
-          m = JSON.parse(b.toString());
+          m2 = JSON.parse(b.toString());
         } catch (e) {
           return;
         }
         const t = tp.split("/").pop(), l = seen[t];
-        if (!m || !m.v || l && (m.t < l.t || m.t === l.t && m.from === l.from)) return;
-        seen[t] = m;
-        hear(t, m);
+        if (!m2 || !m2.v || l && (m2.t < l.t || m2.t === l.t && m2.from === l.from)) return;
+        seen[t] = m2;
+        hear(t, m2);
       });
       return c;
     });
@@ -3083,7 +3087,7 @@ const ROOMS = {
     return { v: r[0], text: r[1], opts: S.q.perm.map((k) => r[2 + k]), right: S.q.perm.indexOf(0), fact: r[6] };
   };
   const done = () => Math.max(...S.pos) >= GOAL || S.round >= DAWN && S.pos[0] !== S.pos[1];
-  const RELAYS = window.RELAYS || ["wss://broker.emqx.io:8084/mqtt", "wss://broker.hivemq.com:8884/mqtt"];
+  const RELAYS = window.RELAYS || ["wss://broker.emqx.io:8084/mqtt", "wss://broker.hivemq.com:8884/mqtt", "wss://demo@demo.tbmq.io/mqtt"];
   const topic = (t) => `outsmart-emma/v1/${code}/${t}`;
   let code = "", clients = [], seen = {}, out = {}, hear = () => {
   }, beatId = 0, lostAt = 0;
